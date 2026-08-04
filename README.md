@@ -1,4 +1,4 @@
-# 🔐 Task 6 – Password Strength Evaluation
+# 🔐 Password Strength Evaluation
 
 > “A weak password is an open door for attackers.”
 
